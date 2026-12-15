@@ -1,5 +1,10 @@
 # idea-git-tool
 
+> **维护模式（2026-12-08 裁定）**：本项目进入维护模式，默认不再主动开发；
+> git 历史、构建脚本与 README 保持可用，新需求另议。该裁定依据工作区全项目
+> 深度分析（`ANALYSIS-workspace-full-2026-12-08.md`）：2026-10-15 起无提交，
+> 为工具带中最低活跃项。
+
 A desktop Git client with IDEA-style staging, built with Tauri 2 (Rust + git2)
 and React 19 + TypeScript.
 
